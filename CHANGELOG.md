@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## v0.11.0 - 2026-11-30
+
+### Highlights
+
+* Raise the `pybgpkit-parser` requirement to `>=0.25.0`, which builds on `bgpkit-parser` v0.25.0.
+  The 0.25 line replaces the record-framing core: a full-table element count on an rrc00 RIB drops
+  from 39.8 s to 2.3 s, and a filtered scan no longer decodes the attributes of records it cannot
+  match. Parsed files also gain BMP version 4 and BMP ADD-PATH support and the element attribute
+  fixes, with no Python API change.
+
 ## v0.10.0 - 2026-11-06
 
 ### Highlights
