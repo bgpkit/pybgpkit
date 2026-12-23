@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## v0.12.0 - 2026-12-23
+
+### Highlights
+
+* Raise the `pybgpkit-parser` requirement to `>=0.26.0`, which builds on `bgpkit-parser` v0.26.0 (RFC conformance validation warnings, zero-length attribute and attribute flag validation, RFC 10093 NHC, RFC 9687 Send Hold Timer, RFC 10085 FlowSpec redirects, and the corrected RFC 8955 FlowSpec encodings). No Python API change.
+
 ## v0.11.0 - 2026-11-30
 
 ### Highlights
